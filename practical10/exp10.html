@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portal | D.A.V College</title>
+</head>
+
+<body bgcolor="lightyellow">
+
+    <!-- Skip Navigation Link -->
+    <a href="#main-content">Skip to Main Content</a>
+
+    <header>
+        <h1>D.A.V College Student Portal</h1>
+        <p>Welcome back, Student | Academic Year: 2026</p>
+
+        <!-- College Logo -->
+        <img src="college-logo.jpg"
+             alt="D.A.V College official logo"
+             width="150">
+        <hr>
+    </header>
+
+    <nav aria-label="Main Navigation">
+        <ul>
+            <li><a href="#dashboard">Dashboard</a></li>
+            <li><a href="#courses">Enrolled Courses</a></li>
+            <li><a href="#support">Help & Support</a></li>
+        </ul>
+    </nav>
+
+    <main id="main-content">
+
+        <!-- Dashboard Section -->
+        <section id="dashboard">
+            <h2>Academic Dashboard</h2>
+
+            <table border="1" cellpadding="10">
+                <caption>
+                    Student Academic Information
+                </caption>
+
+                <tr>
+                    <th scope="col">Current GPA</th>
+                    <th scope="col">Credits Earned</th>
+                    <th scope="col">Pending Fees</th>
+                </tr>
+
+                <tr>
+                    <td>3.85</td>
+                    <td>45 Credits</td>
+                    <td>$0.00</td>
+                </tr>
+            </table>
+        </section>
+
+        <br>
+
+        <!-- Courses Section -->
+        <section id="courses">
+            <h2>Your Active Courses</h2>
+
+            <ul>
+                <li>CS-201: Data Structures and Algorithms</li>
+                <li>CS-202: Advanced Web Technologies</li>
+                <li>MAT-301: Discrete Mathematics</li>
+            </ul>
+        </section>
+
+        <br>
+
+        <!-- Support Section -->
+        <section id="support">
+            <h2>Support & Feedback Desk</h2>
+
+            <p>
+                Submit your queries or feedback regarding
+                campus facilities directly to administration.
+            </p>
+
+            <form action="#" method="post">
+
+                <label for="studentId">
+                    Student ID:
+                </label>
+                <input type="text"
+                       id="studentId"
+                       name="studentId"
+                       required
+                       aria-required="true">
+
+                <br><br>
+
+                <label for="category">
+                    Issue Category:
+                </label>
+                <select id="category" name="category">
+                    <option value="academics">Academics</option>
+                    <option value="it">IT Support</option>
+                    <option value="facilities">Campus Facilities</option>
+                </select>
+
+                <br><br>
+
+                <label for="message">
+                    Your Message:
+                </label>
+
+                <textarea id="message"
+                          name="message"
+                          rows="5"
+                          cols="40"
+                          required
+                          aria-required="true"></textarea>
+
+                <br><br>
+
+                <input type="submit" value="Submit Ticket">
+                <input type="reset" value="Clear Form">
+
+            </form>
+        </section>
+
+    </main>
+
+    <footer>
+        <hr>
+        <p>&copy; 2026 D.A.V College Student Portal. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
